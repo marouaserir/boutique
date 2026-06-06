@@ -1,0 +1,21 @@
+<svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#fff5f8"/>
+  
+  <!-- Dress body -->
+  <path d="M 60 40 Q 60 30 70 30 L 130 30 Q 140 30 140 40 L 145 180 Q 145 250 100 280 Q 55 250 55 180 Z" fill="#d63384" opacity="0.9"/>
+  
+  <!-- Floral pattern -->
+  <circle cx="80" cy="80" r="5" fill="#ff69b4"/>
+  <circle cx="120" cy="100" r="5" fill="#ff1493"/>
+  <circle cx="90" cy="140" r="4" fill="#ffb3d9"/>
+  <circle cx="110" cy="160" r="4" fill="#ff69b4"/>
+  <circle cx="75" cy="180" r="3" fill="#ff1493"/>
+  <circle cx="125" cy="200" r="3" fill="#ffb3d9"/>
+  
+  <!-- Neckline details -->
+  <ellipse cx="100" cy="35" rx="25" ry="8" fill="#ffb3d9"/>
+  
+  <!-- Waist detail -->
+  <ellipse cx="100" cy="110" rx="35" ry="6" fill="#ff69b4" opacity="0.6"/>
+</svg>

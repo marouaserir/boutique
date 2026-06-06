@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Produit Rose Couture</title>
+  <desc id="desc">Illustration d’un produit Rose Couture</desc>
+  <rect width="480" height="320" fill="#ffe7f2"/>
+  <rect x="40" y="40" width="400" height="220" rx="24" fill="#ffd6ec"/>
+  <circle cx="160" cy="150" r="52" fill="#f5a0d4" opacity="0.9"/>
+  <circle cx="320" cy="150" r="52" fill="#d63384" opacity="0.9"/>
+  <path d="M130 220 C180 260 300 240 350 200" stroke="#d63384" stroke-width="16" fill="none" opacity="0.7"/>
+  <text x="50%" y="288" text-anchor="middle" font-family="sans-serif" fill="#7f6a7d" font-size="24">Rose Couture</text>
+</svg>

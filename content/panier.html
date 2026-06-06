@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier | Rose Couture</title>
+    <link rel="stylesheet" href="../style/main.css">
+    <link rel="stylesheet" href="../style/commande.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html">Rose Couture</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+            <nav id="main-navigation" class="main-nav" aria-label="Navigation panier">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li class="nav-guest nav-login"><a href="connexion.html">Connexion</a></li>
+                    <li class="nav-guest nav-register"><a href="inscription.html">Inscription</a></li>
+                    <li class="nav-auth nav-account" hidden><a href="commande.html">Mon compte</a></li>
+                    <li class="nav-auth nav-welcome" hidden><span>Bienvenue, <strong id="nav-user-name"></strong></span></li>
+                    <li class="nav-auth nav-logout" hidden><button id="logout-button" class="btn btn-ghost">Déconnexion</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="cart-page">
+        <div class="container">
+            <section class="cart-intro" aria-labelledby="cart-title">
+                <h1 id="cart-title">Votre panier</h1>
+                <p>Gérez les produits, modifiez les quantités, supprimez des articles et passez ensuite à la commande.</p>
+            </section>
+
+            <section class="cart-layout" aria-labelledby="cart-items-title">
+                <h2 id="cart-items-title" class="sr-only">Contenu du panier</h2>
+                <div class="cart-items" id="cart-items" aria-live="polite">
+                    <!-- Les lignes du panier seront insérées ici dynamiquement -->
+                </div>
+
+                <aside class="cart-summary" aria-labelledby="summary-title">
+                    <h2 id="summary-title">Résumé du panier</h2>
+                    <div class="summary-row">
+                        <span>Articles</span>
+                        <span id="summary-count">0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Sous-total</span>
+                        <span id="summary-subtotal">0,00 €</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span>Total</span>
+                        <span id="summary-total">0,00 €</span>
+                    </div>
+                    <a class="btn btn-primary" href="commande.html">Passer à la commande</a>
+                    <p class="summary-note">Le panier est conservé localement et vous pouvez finaliser votre commande sur la page suivante.</p>
+                </aside>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand" href="../index.html">Rose Couture</a>
+                <p>Une gestion locale du panier et une navigation fluide entre les pages.</p>
+            </div>
+            <div>
+                <h2>Navigation</h2>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Contact</h2>
+                <address>
+                    contact@rosecouture.com<br>
+                    +33 1 23 45 67 89
+                </address>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/produits-data.js"></script>
+    <script src="../javascript/panier.js"></script>
+</body>
+</html>

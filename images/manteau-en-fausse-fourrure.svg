@@ -1,0 +1,27 @@
+<svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#fff5f8"/>
+  
+  <!-- Coat body -->
+  <path d="M 45 50 Q 45 40 55 40 L 145 40 Q 155 40 155 50 L 165 250 Q 165 270 145 280 L 55 280 Q 35 270 35 250 Z" fill="#d4a5a5"/>
+  
+  <!-- Fur texture (using circles) -->
+  <circle cx="60" cy="70" r="8" fill="#e8c4c4" opacity="0.6"/>
+  <circle cx="140" cy="80" r="8" fill="#e8c4c4" opacity="0.6"/>
+  <circle cx="70" cy="150" r="9" fill="#e8c4c4" opacity="0.6"/>
+  <circle cx="130" cy="160" r="9" fill="#e8c4c4" opacity="0.6"/>
+  <circle cx="75" cy="220" r="7" fill="#e8c4c4" opacity="0.6"/>
+  <circle cx="125" cy="230" r="7" fill="#e8c4c4" opacity="0.6"/>
+  
+  <!-- Buttons -->
+  <circle cx="100" cy="90" r="5" fill="#d63384"/>
+  <circle cx="100" cy="140" r="5" fill="#d63384"/>
+  <circle cx="100" cy="190" r="5" fill="#d63384"/>
+  
+  <!-- Collar -->
+  <path d="M 60 45 Q 100 30 140 45 L 135 70 Q 100 65 65 70 Z" fill="#e8c4c4"/>
+  
+  <!-- Lapels -->
+  <path d="M 75 50 L 95 120" stroke="#d4a5a5" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M 125 50 L 105 120" stroke="#d4a5a5" stroke-width="2" fill="none" opacity="0.5"/>
+</svg>

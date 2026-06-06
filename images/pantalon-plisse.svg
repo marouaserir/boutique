@@ -1,0 +1,26 @@
+<svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#fff5f8"/>
+  
+  <!-- Pleated pants body (flowing shape) -->
+  <path d="M 50 50 Q 50 40 60 40 L 140 40 Q 150 40 150 50 L 155 180 Q 155 200 140 280 L 100 280 L 60 280 Q 45 200 45 180 Z" fill="#e8bbb8" opacity="0.85"/>
+  
+  <!-- Pleat lines (vertical) -->
+  <path d="M 70 50 Q 68 100 70 200 L 72 280" stroke="#d63384" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M 90 50 Q 92 100 90 200 L 88 280" stroke="#d63384" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M 110 50 Q 108 100 110 200 L 112 280" stroke="#d63384" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M 130 50 Q 132 100 130 200 L 128 280" stroke="#d63384" stroke-width="1.5" fill="none" opacity="0.4"/>
+  
+  <!-- Waistband -->
+  <rect x="50" y="40" width="100" height="8" fill="#d63384" opacity="0.7"/>
+  
+  <!-- Button -->
+  <circle cx="100" cy="45" r="3" fill="#c0c0c0"/>
+  
+  <!-- Zipper -->
+  <line x1="100" y1="48" x2="100" y2="65" stroke="#c0c0c0" stroke-width="2"/>
+  
+  <!-- Flow detail -->
+  <path d="M 55 150 Q 40 200 45 280" stroke="#ffb3d9" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M 145 150 Q 160 200 155 280" stroke="#ffb3d9" stroke-width="2" fill="none" opacity="0.4"/>
+</svg>

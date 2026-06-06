@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits | Rose Couture</title>
+    <link rel="stylesheet" href="../style/main.css">
+    <link rel="stylesheet" href="../style/produits.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html">Rose Couture</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+            <nav id="main-navigation" class="main-nav" aria-label="Navigation produits">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li class="nav-guest nav-login"><a href="connexion.html">Connexion</a></li>
+                    <li class="nav-guest nav-register"><a href="inscription.html">Inscription</a></li>
+                    <li class="nav-auth nav-account" hidden><a href="commande.html">Mon compte</a></li>
+                    <li class="nav-auth nav-welcome" hidden><span>Bienvenue, <strong id="nav-user-name"></strong></span></li>
+                    <li class="nav-auth nav-logout" hidden><button id="logout-button" class="btn btn-ghost">Déconnexion</button></li>
+                    <li><a href="panier.html">Panier</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="products-page">
+        <section class="products-hero" aria-labelledby="products-title">
+            <div class="container">
+                <h1 id="products-title">Nos produits</h1>
+                <p>Explorez notre catalogue sans créer de pages par catégorie : le filtrage se fait directement sur cette page.</p>
+            </div>
+        </section>
+
+        <section class="products-controls container" aria-label="Filtres et recherche de produits">
+            <h2 class="sr-only">Filtres et recherche de produits</h2>
+            <div class="controls-group">
+                <label for="search-input">Rechercher</label>
+                <input type="search" id="search-input" placeholder="Rechercher un produit" aria-label="Recherche de produits">
+            </div>
+            <div class="controls-group">
+                <label for="category-select">Catégorie</label>
+                <select id="category-select" aria-label="Filtrer par catégorie">
+                    <option value="all">Toutes les catégories</option>
+                </select>
+            </div>
+            <div class="controls-group">
+                <label for="sort-select">Trier par prix</label>
+                <select id="sort-select" aria-label="Trier par prix">
+                    <option value="default">Trier</option>
+                    <option value="asc">Prix croissant</option>
+                    <option value="desc">Prix décroissant</option>
+                </select>
+            </div>
+            <div class="cart-status" aria-live="polite" id="cart-count">Panier : 0 article</div>
+        </section>
+
+        <section class="products-grid container" id="products-grid" aria-live="polite">
+            <h2 class="sr-only">Catalogue des produits</h2>
+            <!-- Les cartes produits seront insérées ici dynamiquement -->
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand" href="../index.html">Rose Couture</a>
+                <p>Une boutique de mode féminine, simple et réactive avec gestion client uniquement côté navigateur.</p>
+            </div>
+            <div>
+                <h2>Navigation</h2>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="connexion.html">Connexion</a></li>
+                    <li><a href="inscription.html">Inscription</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Contact</h2>
+                <address>
+                    contact@rosecouture.com<br>
+                    +33 1 23 45 67 89
+                </address>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/produits-data.js"></script>
+    <script src="../javascript/produits.js"></script>
+</body>
+</html>

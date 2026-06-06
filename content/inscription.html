@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription | Rose Couture</title>
+    <link rel="stylesheet" href="../style/main.css">
+    <link rel="stylesheet" href="../style/auth.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html">Rose Couture</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+            <nav id="main-navigation" class="main-nav" aria-label="Navigation inscription">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li class="nav-guest nav-login"><a href="connexion.html">Connexion</a></li>
+                    <li class="nav-guest nav-register"><a href="inscription.html">Inscription</a></li>
+                    <li class="nav-auth nav-account" hidden><a href="commande.html">Mon compte</a></li>
+                    <li class="nav-auth nav-welcome" hidden><span>Bienvenue, <strong id="nav-user-name"></strong></span></li>
+                    <li class="nav-auth nav-logout" hidden><button id="logout-button" class="btn btn-ghost">Déconnexion</button></li>
+                    <li><a href="panier.html">Panier</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <section class="auth-panel" aria-labelledby="inscription-title">
+            <div class="container">
+                <h1 id="inscription-title">Créer un compte</h1>
+                <p class="page-description">Remplissez les champs ci-dessous pour vous inscrire et bénéficier de nos offres exclusives.</p>
+
+                <form id="register-form" novalidate>
+                    <div class="form-group">
+                        <label for="lastname">Nom</label>
+                        <input type="text" id="lastname" name="lastname" required autocomplete="family-name" aria-describedby="lastname-help">
+                        <small id="lastname-help" class="field-help">2 à 20 lettres, sans espaces ni chiffres.</small>
+                        <p class="error-message" id="lastname-error" aria-live="polite"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="firstname">Prénom</label>
+                        <input type="text" id="firstname" name="firstname" required autocomplete="given-name" aria-describedby="firstname-help">
+                        <small id="firstname-help" class="field-help">2 à 20 lettres, sans espaces ni chiffres.</small>
+                        <p class="error-message" id="firstname-error" aria-live="polite"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-help">
+                        <small id="email-help" class="field-help">Entrez une adresse email valide.</small>
+                        <p class="error-message" id="email-error" aria-live="polite"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Mot de passe</label>
+                        <input type="password" id="password" name="password" required autocomplete="new-password" aria-describedby="password-help">
+                        <small id="password-help" class="field-help">Au moins 8 caractères, 1 majuscule, 1 minuscule et 1 chiffre.</small>
+                        <p class="error-message" id="password-error" aria-live="polite"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm-password">Confirmation du mot de passe</label>
+                        <input type="password" id="confirm-password" name="confirm-password" required autocomplete="new-password" aria-describedby="confirm-help">
+                        <small id="confirm-help" class="field-help">Retapez le même mot de passe.</small>
+                        <p class="error-message" id="confirm-error" aria-live="polite"></p>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">S'inscrire</button>
+                    <p class="status-message" id="register-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="auth-footer">
+        <div class="container">Déjà un compte ? <a href="connexion.html">Connectez-vous</a></div>
+    </footer>
+
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/inscription.js"></script>
+</body>
+</html>

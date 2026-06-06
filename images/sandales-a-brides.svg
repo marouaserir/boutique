@@ -1,0 +1,34 @@
+<svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#fff5f8"/>
+  
+  <!-- Left sandal sole -->
+  <ellipse cx="60" cy="200" rx="28" ry="15" fill="#8b6b6b"/>
+  
+  <!-- Right sandal sole -->
+  <ellipse cx="140" cy="200" rx="28" ry="15" fill="#8b6b6b"/>
+  
+  <!-- Left straps -->
+  <path d="M 50 200 L 45 140 Q 45 120 60 115" stroke="#ffb3d9" stroke-width="5" fill="none"/>
+  <path d="M 70 200 L 75 140 Q 80 120 90 115" stroke="#ffb3d9" stroke-width="5" fill="none"/>
+  
+  <!-- Right straps -->
+  <path d="M 150 200 L 155 140 Q 155 120 140 115" stroke="#ffb3d9" stroke-width="5" fill="none"/>
+  <path d="M 130 200 L 125 140 Q 120 120 110 115" stroke="#ffb3d9" stroke-width="5" fill="none"/>
+  
+  <!-- Buckle on left -->
+  <circle cx="57" cy="125" r="4" fill="#d63384" opacity="0.8"/>
+  
+  <!-- Buckle on right -->
+  <circle cx="143" cy="125" r="4" fill="#d63384" opacity="0.8"/>
+  
+  <!-- Toe separators -->
+  <line x1="60" y1="210" x2="60" y2="245" stroke="#d4a5a5" stroke-width="2"/>
+  <line x1="140" y1="210" x2="140" y2="245" stroke="#d4a5a5" stroke-width="2"/>
+  
+  <!-- Toes hint -->
+  <path d="M 40 250 L 35 275" stroke="#d4a5a5" stroke-width="2" opacity="0.5"/>
+  <path d="M 120 250 L 115 275" stroke="#d4a5a5" stroke-width="2" opacity="0.5"/>
+  <path d="M 80 250 L 85 275" stroke="#d4a5a5" stroke-width="2" opacity="0.5"/>
+  <path d="M 160 250 L 165 275" stroke="#d4a5a5" stroke-width="2" opacity="0.5"/>
+</svg>

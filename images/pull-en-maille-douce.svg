@@ -1,0 +1,30 @@
+<svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#fff5f8"/>
+  
+  <!-- Sweater body -->
+  <path d="M 50 50 Q 50 35 60 35 L 140 35 Q 150 35 150 50 L 150 220 Q 150 240 135 250 L 65 250 Q 50 240 50 220 Z" fill="#ffb3d9" opacity="0.8"/>
+  
+  <!-- Sleeves -->
+  <ellipse cx="30" cy="80" rx="20" ry="45" fill="#ffb3d9" opacity="0.75"/>
+  <ellipse cx="170" cy="80" rx="20" ry="45" fill="#ffb3d9" opacity="0.75"/>
+  
+  <!-- Neck opening -->
+  <ellipse cx="100" cy="45" rx="18" ry="15" fill="#fff5f8"/>
+  
+  <!-- Knit texture dots -->
+  <circle cx="70" cy="80" r="2" fill="#d63384" opacity="0.3"/>
+  <circle cx="90" cy="100" r="2" fill="#d63384" opacity="0.3"/>
+  <circle cx="130" cy="90" r="2" fill="#d63384" opacity="0.3"/>
+  <circle cx="75" cy="140" r="2" fill="#d63384" opacity="0.3"/>
+  <circle cx="110" cy="150" r="2" fill="#d63384" opacity="0.3"/>
+  <circle cx="120" cy="180" r="2" fill="#d63384" opacity="0.3"/>
+  <circle cx="80" cy="200" r="2" fill="#d63384" opacity="0.3"/>
+  
+  <!-- Cuff detail -->
+  <ellipse cx="30" cy="125" rx="18" ry="8" fill="#ffb3d9" opacity="0.6"/>
+  <ellipse cx="170" cy="125" rx="18" ry="8" fill="#ffb3d9" opacity="0.6"/>
+  
+  <!-- Hem detail -->
+  <path d="M 55 245 L 145 245" stroke="#d63384" stroke-width="2" opacity="0.4"/>
+</svg>

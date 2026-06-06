@@ -1,0 +1,18 @@
+<svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#fff5f8"/>
+  
+  <!-- Blouse body -->
+  <path d="M 50 40 L 50 150 L 45 280 L 75 280 L 75 150 L 125 150 L 125 280 L 155 280 L 150 150 L 150 40 Q 150 30 140 30 L 60 30 Q 50 30 50 40 Z" fill="#f4c5d6" opacity="0.9"/>
+  
+  <!-- Satin shine effect -->
+  <ellipse cx="75" cy="80" rx="15" ry="40" fill="white" opacity="0.3"/>
+  
+  <!-- Buttons -->
+  <circle cx="100" cy="60" r="3" fill="#d63384"/>
+  <circle cx="100" cy="90" r="3" fill="#d63384"/>
+  <circle cx="100" cy="120" r="3" fill="#d63384"/>
+  
+  <!-- Collar -->
+  <path d="M 70 35 L 100 45 L 130 35" fill="#ffb3d9" opacity="0.8"/>
+</svg>

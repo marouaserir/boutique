@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "nom": "Robe midi fleurie",
+    "prix": 7900,
+    "categorie": "robes",
+    "image": "robe-fleurie.jpg"
+  },
+  {
+    "id": 2,
+    "nom": "Blouse en satin",
+    "prix": 5490,
+    "categorie": "tops",
+    "image": "blouse-satin.jpg"
+  },
+  {
+    "id": 3,
+    "nom": "Jean taille haute",
+    "prix": 6900,
+    "categorie": "bas",
+    "image": "jean-taille-haute.jpg"
+  },
+  {
+    "id": 4,
+    "nom": "Manteau en fausse fourrure",
+    "prix": 12900,
+    "categorie": "manteaux",
+    "image": "manteau-fourrure.jpg"
+  },
+  {
+    "id": 5,
+    "nom": "Sac en cuir rose",
+    "prix": 5990,
+    "categorie": "accessoires",
+    "image": "sac-rose.jpg"
+  },
+  {
+    "id": 6,
+    "nom": "Sandales à brides",
+    "prix": 4590,
+    "categorie": "chaussures",
+    "image": "sandales-brides.jpg"
+  },
+  {
+    "id": 7,
+    "nom": "Pantalon plissé",
+    "prix": 6500,
+    "categorie": "bas",
+    "image": "pantalon-plisse.jpg"
+  },
+  {
+    "id": 8,
+    "nom": "Pull en maille douce",
+    "prix": 7200,
+    "categorie": "tops",
+    "image": "pull-maille.jpg"
+  },
+  {
+    "id": 9,
+    "nom": "Boucles d'oreilles nacre",
+    "prix": 3290,
+    "categorie": "accessoires",
+    "image": "boucles-nacre.jpg"
+  }
+]

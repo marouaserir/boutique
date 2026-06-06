@@ -1,0 +1,23 @@
+<svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#fff5f8"/>
+  
+  <!-- Bag body -->
+  <path d="M 50 80 Q 50 60 60 55 L 140 55 Q 150 60 150 80 L 155 200 Q 155 230 130 240 L 70 240 Q 45 230 45 200 Z" fill="#d63384" opacity="0.85"/>
+  
+  <!-- Bag shine effect -->
+  <ellipse cx="75" cy="100" rx="12" ry="35" fill="white" opacity="0.25"/>
+  
+  <!-- Handles -->
+  <path d="M 70 55 Q 70 20 100 15 Q 130 20 130 55" stroke="#d63384" stroke-width="6" fill="none" opacity="0.9"/>
+  
+  <!-- Handle shine -->
+  <path d="M 75 50 Q 75 25 100 20 Q 125 25 125 50" stroke="#ff69b4" stroke-width="2" fill="none" opacity="0.4"/>
+  
+  <!-- Clasp -->
+  <rect x="95" y="78" width="10" height="8" fill="#c0c0c0" rx="1"/>
+  
+  <!-- Stitching detail -->
+  <path d="M 55 100 Q 50 120 50 160 Q 50 200 60 225" stroke="#ffb3d9" stroke-width="1.5" fill="none" opacity="0.5" stroke-dasharray="3,3"/>
+  <path d="M 145 100 Q 150 120 150 160 Q 150 200 140 225" stroke="#ffb3d9" stroke-width="1.5" fill="none" opacity="0.5" stroke-dasharray="3,3"/>
+</svg>

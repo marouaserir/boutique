@@ -1,0 +1,46 @@
+<svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#fff5f8"/>
+  
+  <!-- Head silhouette (simple) -->
+  <circle cx="70" cy="80" r="22" fill="#e8c4c4" opacity="0.6"/>
+  <circle cx="130" cy="80" r="22" fill="#e8c4c4" opacity="0.6"/>
+  
+  <!-- Left earring post -->
+  <line x1="70" y1="65" x2="70" y2="100" stroke="#c0c0c0" stroke-width="2"/>
+  
+  <!-- Right earring post -->
+  <line x1="130" y1="65" x2="130" y2="100" stroke="#c0c0c0" stroke-width="2"/>
+  
+  <!-- Left pearl -->
+  <circle cx="70" cy="130" r="14" fill="#f0e6d8"/>
+  <circle cx="70" cy="130" r="14" fill="url(#pearlGradient)" opacity="0.8"/>
+  
+  <!-- Right pearl -->
+  <circle cx="130" cy="130" r="14" fill="#f0e6d8"/>
+  <circle cx="130" cy="130" r="14" fill="url(#pearlGradient)" opacity="0.8"/>
+  
+  <!-- Pearl shine (left) -->
+  <circle cx="66" cy="122" r="6" fill="white" opacity="0.6"/>
+  
+  <!-- Pearl shine (right) -->
+  <circle cx="126" cy="122" r="6" fill="white" opacity="0.6"/>
+  
+  <!-- Pearl reflection (left) -->
+  <ellipse cx="72" cy="135" rx="4" ry="3" fill="white" opacity="0.4"/>
+  
+  <!-- Pearl reflection (right) -->
+  <ellipse cx="132" cy="135" rx="4" ry="3" fill="white" opacity="0.4"/>
+  
+  <!-- Connector wires to pearls -->
+  <path d="M 70 100 L 70 115" stroke="#d63384" stroke-width="1" opacity="0.5"/>
+  <path d="M 130 100 L 130 115" stroke="#d63384" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <radialGradient id="pearlGradient" cx="30%" cy="30%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0.3" />
+    </radialGradient>
+  </defs>
+</svg>

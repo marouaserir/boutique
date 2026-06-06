@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rose Couture - Boutique de vêtements femme</title>
+    <link rel="stylesheet" href="style/main.css">
+    <link rel="stylesheet" href="style/accueil.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Rose Couture</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+            <nav id="main-navigation" class="main-nav" aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="content/produits.html">Produits</a></li>
+                    <li class="nav-guest nav-login"><a href="content/connexion.html">Connexion</a></li>
+                    <li class="nav-guest nav-register"><a href="content/inscription.html">Inscription</a></li>
+                    <li class="nav-auth nav-account" hidden><a href="content/commande.html">Mon compte</a></li>
+                    <li class="nav-auth nav-welcome" hidden><span>Bienvenue, <strong id="nav-user-name"></strong></span></li>
+                    <li class="nav-auth nav-logout" hidden><button id="logout-button" class="btn btn-ghost">Déconnexion</button></li>
+                    <li><a href="content/panier.html">Panier</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-content">
+                <div class="hero-copy">
+                    <p class="eyebrow">Bienvenue chez Rose Couture</p>
+                    <h1 id="hero-title">La mode féminine qui sublime chaque instant</h1>
+                    <p class="hero-text">Explorez une collection de vêtements et accessoires rose et chic, pensée pour les femmes qui aiment style, confort et modernité.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="content/produits.html">Voir les produits</a>
+                        <a class="btn btn-secondary" href="content/inscription.html">Créer un compte</a>
+                    </div>
+                </div>
+                <div class="hero-illustration" aria-hidden="true">
+                    <div class="hero-badge">Nouveautés</div>
+                    <div class="hero-panel">Livraison rapide</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" aria-labelledby="about-title">
+            <div class="container">
+                <span class="section-label">À propos</span>
+                <h2 id="about-title">Une boutique pensée pour simplifier vos achats</h2>
+                <p class="section-text">Chez Rose Couture, nous sélectionnons des silhouettes féminines et chic pour vous accompagner avec élégance au quotidien.</p>
+                <div class="about-grid">
+                    <article class="feature-card">
+                        <h3>Qualité garantie</h3>
+                        <p>Produits choisis avec soin, testés pour leur performance et leur durabilité.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Paiement sécurisé</h3>
+                        <p>Transactions protégées et options de paiement flexibles pour plus de tranquillité.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Support client</h3>
+                        <p>Une équipe disponible pour répondre à vos questions du lundi au vendredi.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular-products" aria-labelledby="popular-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Produits vedettes</span>
+                    <h2 id="popular-title">Nos meilleures ventes</h2>
+                    <p class="section-text">Découvrez les articles préférés de nos clients sélectionnés pour leur style, leur confort et leur qualité.</p>
+                </div>
+                <ul class="products-grid">
+                    <li class="product-card">
+                        <div class="product-card-image"></div>
+                        <h3>Robe midi satinée</h3>
+                        <p>Coupe fluide et détails délicats pour un look raffiné en soirée.</p>
+                        <p class="product-price">89,99 €</p>
+                        <a class="btn btn-card" href="content/produits.html">Voir le produit</a>
+                    </li>
+                    <li class="product-card">
+                        <div class="product-card-image"></div>
+                        <h3>Sac à main pastel</h3>
+                        <p>Accessoire chic et spacieux, parfait pour vos journées citadines.</p>
+                        <p class="product-price">54,99 €</p>
+                        <a class="btn btn-card" href="content/produits.html">Voir le produit</a>
+                    </li>
+                    <li class="product-card">
+                        <div class="product-card-image"></div>
+                        <h3>Mules en cuir</h3>
+                        <p>Confort et féminité pour accompagner toutes vos tenues.</p>
+                        <p class="product-price">69,99 €</p>
+                        <a class="btn btn-card" href="content/produits.html">Voir le produit</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="cta" aria-labelledby="cta-title">
+            <div class="container cta-box">
+                <div>
+                    <h2 id="cta-title">Prêt à découvrir votre prochain coup de cœur ?</h2>
+                    <p>Rejoignez notre communauté et profitez d'offres exclusives dès aujourd'hui.</p>
+                </div>
+                <a class="btn btn-primary" href="content/inscription.html">S'inscrire</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand" href="index.html">Rose Couture</a>
+                <p>Une boutique dédiée à la mode féminine, simple, élégante et inspirante.</p>
+            </div>
+            <div>
+                <h3>Liens utiles</h3>
+                <ul class="footer-links">
+                    <li><a href="content/produits.html">Produits</a></li>
+                    <li><a href="content/connexion.html">Connexion</a></li>
+                    <li><a href="content/inscription.html">Inscription</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <address>
+                    contact@rosecouture.com<br>
+                    +33 1 23 45 67 89
+                </address>
+            </div>
+        </div>
+        <p class="footer-note">© 2026 Rose Couture. Tous droits réservés.</p>
+    </footer>
+
+    <script src="javascript/main.js"></script>
+</body>
+</html>

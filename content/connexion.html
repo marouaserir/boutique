@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion | Rose Couture</title>
+    <link rel="stylesheet" href="../style/main.css">
+    <link rel="stylesheet" href="../style/auth.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html">Rose Couture</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+            <nav id="main-navigation" class="main-nav" aria-label="Navigation connexion">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li class="nav-guest nav-login"><a href="connexion.html">Connexion</a></li>
+                    <li class="nav-guest nav-register"><a href="inscription.html">Inscription</a></li>
+                    <li class="nav-auth nav-account" hidden><a href="commande.html">Mon compte</a></li>
+                    <li class="nav-auth nav-welcome" hidden><span>Bienvenue, <strong id="nav-user-name"></strong></span></li>
+                    <li class="nav-auth nav-logout" hidden><button id="logout-button" class="btn btn-ghost">Déconnexion</button></li>
+                    <li><a href="panier.html">Panier</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <section class="auth-panel" aria-labelledby="connexion-title">
+            <div class="container">
+                <h1 id="connexion-title">Connexion</h1>
+                <p class="page-description">Entrez vos identifiants pour accéder à votre espace client.</p>
+
+                <form id="login-form" novalidate>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                        <p class="error-message" id="email-error" aria-live="polite"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Mot de passe</label>
+                        <input type="password" id="password" name="password" required autocomplete="current-password">
+                        <p class="error-message" id="password-error" aria-live="polite"></p>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Se connecter</button>
+                    <p class="status-message" id="status-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="auth-footer">
+        <div class="container">Pas encore de compte ? <a href="inscription.html">Inscrivez-vous</a></div>
+    </footer>
+
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/auth.js"></script>
+</body>
+</html>
